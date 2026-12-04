@@ -1,5 +1,7 @@
-from ...utils.utils import read_file
+from utils.utils import read_file
+import logging
 
+logger = logging.getLogger(__name__)
 
 def main1_impl(tuple_):
     pass
