@@ -3,13 +3,14 @@ import logging
 import shutil
 
 
-import Year2026.Day3.main as MODULE
+import Year2026.Day4.main as MODULE
 YEAR = 2026
-DAY = 3
+DAY = 4
 
 FOLDER_PATH = Path("Year" + str(YEAR), f'Day{DAY}')
 TEMPLATE_PATH = Path('DayTemplate')
 EXAMPLE_PATH = (FOLDER_PATH / 'example.txt').resolve()
+EXAMPLE2_PATH = (FOLDER_PATH / 'example2.txt').resolve()
 DATA_PATH = (FOLDER_PATH / 'data.txt').resolve()
 
 def setup_logging(level=logging.INFO):
