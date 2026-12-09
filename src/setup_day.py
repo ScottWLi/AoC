@@ -3,9 +3,9 @@ import logging
 import shutil
 
 
-import Year2026.Day6.main as MODULE
+import Year2026.Day8.main as MODULE
 YEAR = 2026
-DAY = 6
+DAY = 8
 
 FOLDER_PATH = Path("Year" + str(YEAR), f'Day{DAY}')
 TEMPLATE_PATH = Path('DayTemplate')
